@@ -76,7 +76,7 @@ footer ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: w
 <h3>2-4. 課金情報</h3>
 <ul>
 <li>ご利用中のプラン（無料 / スタンダード / 推しプラン）</li>
-<li>チェキ券・衣装券の購入履歴・残数、お迎えした衣装と選んでいる衣装</li>
+<li>チェキ券・衣装券・ドリンク券の購入履歴・残数、お迎えした衣装と選んでいる衣装、ドリンク券の使用の記録（相手のキャスト・日時）</li>
 <li>In-App Purchase のトランザクション情報</li>
 </ul>
 <p>また、本サービスが Apple In-App Purchase または Google Play Billing と連携する過程で、Apple Inc. または Google LLC から以下の情報を取得する場合があります。</p>
@@ -94,7 +94,7 @@ footer ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: w
 <li>ご契約の状態（契約期間、解約の予約の有無）</li>
 <li>返金・お支払いの取消し（チャージバック）の有無</li>
 </ul>
-<p>なお、クレジットカード番号等の決済情報は、Apple Inc.、Google LLC または Stripe が管理しており、運営者は保持しません。Web 版では、カード情報は Stripe の決済ページで直接入力していただき、運営者のサーバーを通りません。</p>
+<p>なお、クレジットカード番号等の決済情報は、Apple Inc.、Google LLC または Stripe が管理しており、運営者は保持しません。Web 版では、カード情報は Stripe の決済ページ、または本サービスの画面の上に表示される Stripe のお支払いの画面で直接入力していただき、運営者のサーバーを通りません。</p>
 <h3>2-5. チェキ関連データ</h3>
 <ul>
 <li>チェキ生成時にお客様が入力したポーズ・シチュエーションの指示内容</li>
@@ -123,7 +123,7 @@ footer ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: w
 <ol>
 <li><strong>サービスの提供</strong>：AIキャストとの会話応答の生成、チェキ画像の生成、会話の記憶機能の提供</li>
 <li><strong>サービスの品質改善</strong>：会話ログの統計的な分析によるAIキャストの応答品質の改善（後述の条件に従います）</li>
-<li><strong>課金処理</strong>：サブスクリプション・チェキ券・衣装券の管理</li>
+<li><strong>課金処理</strong>：サブスクリプション・チェキ券・衣装券・ドリンク券の管理</li>
 <li><strong>不正利用の検知・防止</strong>：異常な利用パターンの検出、レート制限の適用</li>
 <li><strong>ユーザーサポート</strong>：お問い合わせ対応時に必要な範囲での情報参照</li>
 <li><strong>法令に基づく対応</strong>：法令・規制当局の要求に基づく対応</li>
@@ -182,7 +182,7 @@ footer ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: w
 <tr>
 <td>Stripe（Stripe, Inc. 及びそのグループ会社）</td>
 <td>米国ほか</td>
-<td>アカウントを識別する番号、購入する商品、お支払いに関する情報（カード情報・メールアドレス等は、お客様が Stripe の決済ページで直接ご提供いただきます）</td>
+<td>アカウントを識別する番号、購入する商品、お支払いに関する情報（カード情報・メールアドレス等は、お客様が Stripe の決済ページまたはお支払いの画面で直接ご提供いただきます）。お支払いの画面を本サービスの上に表示する場合は、不正利用の防止のため、お使いの端末・ブラウザの情報と画面の操作に関する情報を Stripe が取得します</td>
 <td>Web 版でのお支払いの処理、ご契約の管理、不正利用の防止</td>
 </tr>
 <tr>
@@ -283,7 +283,7 @@ footer ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: w
 <tr>
 <td>Stripe（Stripe, Inc. 及びそのグループ会社）</td>
 <td>米国ほか</td>
-<td>Web 版でのお支払い・ご契約に関する情報</td>
+<td>Web 版でのお支払い・ご契約に関する情報、お支払いの際の端末・ブラウザの情報</td>
 </tr>
 <tr>
 <td>Google LLC（AdMob・Play Billing・Firebase）</td>
@@ -343,6 +343,10 @@ footer ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: w
 <td>アカウント存続中</td>
 </tr>
 <tr>
+<td>ドリンク券の残数・使用の記録</td>
+<td>アカウント存続中</td>
+</tr>
+<tr>
 <td>お知らせを届けるための端末の登録番号</td>
 <td>お知らせをオフにするか、ログアウトまたはアカウントの削除を行うまで（通信の状況などにより消去できなかった番号は、残ることがあります。無効になった番号は、お知らせの送信時に消去します）</td>
 </tr>
@@ -397,7 +401,7 @@ footer ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: w
 <h3>アプリ内</h3>
 <p>本サービスのアプリでは、Cookieは使用しません。</p>
 <h3>Web 版</h3>
-<p>Web 版では、ログインの状態や音量などの設定を保つために、お使いのブラウザの保存領域（ローカルストレージ）を使用します。広告の配信や行動の計測のための Cookie・タグは使用しません。お支払いの際は Stripe の決済ページに移動し、Stripe が不正利用の防止等のために Cookie を使用します（詳しくは Stripe のプライバシーポリシーをご覧ください）。</p>
+<p>Web 版では、ログインの状態や音量などの設定を保つために、お使いのブラウザの保存領域（ローカルストレージ）を使用します。広告の配信や行動の計測のための Cookie・タグは使用しません。お支払いの際は、Stripe の決済ページに移動するか、本サービスの画面の上に Stripe のお支払いの画面を表示します。いずれの場合も、Stripe が不正利用の防止等のために Cookie などを使用します（詳しくは Stripe のプライバシーポリシーをご覧ください）。</p>
 <h3>広告トラッキング</h3>
 <p>無料プランのお客様、および任意で広告の視聴を選ばれたお客様には、Google AdMob を通じて広告を配信します。広告配信のため、iOS の App Tracking Transparency（ATT）に基づくトラッキング許可をお願いする場合があります。トラッキングを許可しなくても、本サービスの機能は制限されません（パーソナライズされていない広告が表示されます）。</p>
 <hr />

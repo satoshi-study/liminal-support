@@ -38,7 +38,7 @@ footer ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: w
 <h2>1. はじめに</h2>
 <p>本プライバシーポリシー（以下「本ポリシー」）は、Satoshi Yoshida（以下「運営者」）が提供するAIコンカフェアプリ「Liminal」（以下「本サービス」）において、お客様の個人情報およびその他の情報の取り扱いについて定めるものです。</p>
 <p>運営者は、個人情報の保護に関する法律（以下「個人情報保護法」）その他の関連法令を遵守し、お客様の個人情報を適切に取り扱います。</p>
-<p>本サービスをご利用いただく前に、本ポリシーの内容をよくお読みください。本サービスのアカウントを作成された時点で、本ポリシーに同意いただいたものとみなします。</p>
+<p>本サービスをご利用いただく前に、本ポリシーの内容をよくお読みください。本サービスのアカウントを作成された時点で、本ポリシーに同意いただいたものとみなします。アカウントを作成せずに会話のお試しを利用される場合は、お試しの画面で同意のボタンを押された時点で、本ポリシーに同意いただいたものとみなします。</p>
 <hr />
 <h2>2. 収集する情報</h2>
 <p>本サービスでは、以下の情報を収集します。</p>
@@ -119,6 +119,14 @@ footer ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: w
 <ul>
 <li>お客様がアプリ内の通報機能で送信した内容（通報の種類・理由・対象の会話）</li>
 </ul>
+<h3>2-9. 会話のお試し（アカウントを作成しない場合）</h3>
+<ul>
+<li>お客様が入力した文とキャストの返事：返事を作るために使用し、運営者のデータベースや記録には保存しません。会話を続けるため、最後のご利用からおよそ30分の間だけ、サーバーのメモリに置きます</li>
+<li>IP アドレス：1日にご利用いただける回数を数え、大量のアクセスを防ぐために使用します。回数の記録には残しません</li>
+<li>ご利用の回数：ページが開かれた回数、会話が始まった回数、返事が届いた回数、飲み物が出された回数、最後まで話された回数、登録のボタンが押された回数を、日ごとの合計で数えます。どのリンクから開かれたかの区分も記録します。お客様を識別する番号は記録しません</li>
+<li>AI の利用量：返事を作るのに使った量と費用を、お客様と結び付けずに記録します</li>
+</ul>
+<p>Cookie は使用しません。お名前や連絡先など、個人を特定できる情報は入力しないでください。</p>
 <hr />
 <h2>3. 利用目的</h2>
 <p>収集した情報は、以下の目的でのみ利用します。</p>
@@ -149,7 +157,7 @@ footer ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: w
 <li><strong>委託する情報</strong>：お客様が送信したメッセージ、AIキャストの応答生成に必要なコンテキスト情報</li>
 <li><strong>委託業務の内容</strong>：AIキャストとの会話応答の生成</li>
 <li><strong>利用するAPI</strong>：Claude API（Claude Haiku 5.5モデル）</li>
-<li><strong>データの取扱い</strong>：商用API経由で送信されたデータは、Anthropic社のAIモデルのトレーニングには使用されません。保持期間・利用目的その他の取扱いは、Anthropic社の商用利用規約およびプライバシーポリシー（ <a href="https://www.anthropic.com/legal/commercial-terms">https://www.anthropic.com/legal/commercial-terms</a> / <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a> ）に従います</li>
+<li><strong>データの取扱い</strong>：商用API経由で送信されたデータは、Anthropic社のAIモデルのトレーニングには使用されません。保持期間・利用目的その他の取扱いは、Anthropic社の商用利用規約およびプライバシーポリシー（ <a href="https://www.anthropic.com/legal/commercial-terms">https://www.anthropic.com/legal/commercial-terms</a> / <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a> ）に従います。アカウントを作成しない会話のお試しで入力された文も、同じ取扱いとなります。</li>
 </ul>
 <h4>OpenAI, Inc.（米国カリフォルニア州）</h4>
 <ul>
@@ -387,6 +395,10 @@ footer ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: w
 <tr>
 <td>購入通知の記録（Apple・Google・Stripe からの通知）</td>
 <td>課金履歴と同じ</td>
+</tr>
+<tr>
+<td>会話のお試しの文（アカウントを作成しない場合）</td>
+<td>保存しません（最後のご利用からおよそ30分の間だけサーバーのメモリに置きます）</td>
 </tr>
 <tr>
 <td>サーバーのアクセスログ（Railway）</td>
